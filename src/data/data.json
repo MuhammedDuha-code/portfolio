@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "ad": "Otopark Yönetim Sistemi",
+    "teknoloji": "C# & SQLite",
+    "etiketler": ["C#", "SQLite", "Windows Forms", "ADO.NET"],
+    "aciklama": "Araç giriş-çıkış işlemlerini, ücret hesaplamalarını ve veritabanı kayıtlarını tutan, stajyerlik döneminde geliştirilmiş masaüstü otomasyonu.",
+    "github": "https://github.com/MuhammedDuha-code",
+    "demo": "",
+    "sure": "3 Hafta"
+  },
+  {
+    "id": 2,
+    "ad": "TapGame",
+    "teknoloji": "Flutter",
+    "etiketler": ["Flutter", "Dart", "Shared Preferences", "Vibration API"],
+    "aciklama": "Çevrimdışı çalışabilen, yüksek skorları cihaz hafızasında saklayan ve basma hissiyatını artırmak için titreşim motorunu kullanan eğlenceli mobil oyun.",
+    "github": "https://github.com/MuhammedDuha-code",
+    "demo": "",
+    "sure": "1 Ay"
+  },
+  {
+    "id": 3,
+    "ad": "Kişisel Portfolyo",
+    "teknoloji": "React",
+    "etiketler": ["React", "Vite", "CSS", "Responsive"],
+    "aciklama": "Tamamen bileşen bazlı (component-based) mimariyle sıfırdan geliştirilmiş, karanlık/aydınlık tema ve dinamik filtreleme özelliklerine sahip web sitesi.",
+    "github": "https://github.com/MuhammedDuha-code",
+    "demo": "",
+    "sure": "Devam Ediyor"
+  }
+]
